@@ -1,7 +1,7 @@
 # Relatório da Atividade 2 — Soma de Valores em Paralelo
 
 **Disciplina:** Computação Paralela e Distribuída
-**Aluno(s):** Matheus Nery Walkowicz
+**Aluno(s):** Gabriel Nascimento Feitosa Breguedo
 **Turma:** Noturno
 **Professor:** Rafael Marconi Ramos
 **Data:** 18/03/2026
@@ -13,7 +13,7 @@
 O problema consiste em **somar um grande conjunto de valores inteiros** armazenados em arquivos de texto, onde cada linha contém um número. A tarefa foi implementada de duas formas: serial e paralela, com o objetivo de comparar o desempenho entre as abordagens.
 
 **Qual problema foi implementado:**
-Soma de 1.000.000 (numero1.txt) e 10.000.000 (numero2.txt) de números inteiros lidos de arquivo, além do desafio final com 1.000.000.000 de números (numerogigante.txt).
+Soma de 1.000.000 (numero1.txt) e 10.000.000 (numero2.txt) de números inteiros lidos de arquivo.
 
 **Qual algoritmo foi utilizado:**
 Soma acumulativa com divisão do arquivo em fatias por offset de bytes. Cada processo recebe o offset de início e fim no arquivo, abre o arquivo independentemente e realiza a soma de sua fatia. Ao final, o processo principal agrega os resultados parciais.
@@ -21,7 +21,7 @@ Soma acumulativa com divisão do arquivo em fatias por offset de bytes. Cada pro
 **Tamanhos de entrada:**
 - numero1.txt: 1.000.000 de números — Soma: -88
 - numero2.txt: 10.000.000 de números — Soma: -2.120.566
-- numerogigante.txt: 1.000.000.000 de números — Soma: 17.178
+
 
 **Complexidade aproximada:** O(n) — linear no número de elementos.
 
